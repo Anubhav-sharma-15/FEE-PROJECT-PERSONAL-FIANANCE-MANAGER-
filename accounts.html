@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accounts - FinTrack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="accounts">
+    <nav class="sidebar">
+        <div class="brand">FinTrack<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="transactions.html">Transactions</a></li>
+            <li><a href="goals.html">Goals</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="accounts.html" class="active">Accounts</a></li>
+            <li><a href="notifications.html">Notifications <span id="nav-badge" class="badge hidden"></span></a></li>
+            <li><a href="settings.html">Settings</a></li>
+        </ul>
+        <button id="logoutBtn" class="btn btn-danger btn-block">Logout</button>
+    </nav>
+    <main class="main-content">
+        <header>
+            <div>
+                <h1>Accounts</h1>
+                <p>Manage all your bank and digital accounts</p>
+            </div>
+        </header>
+        
+        <div class="card">
+            <h3>Add New Account</h3>
+            <form id="accountForm" class="grid-form">
+                <div class="form-group">
+                    <label>Account Name</label>
+                    <input type="text" id="accName" required placeholder="e.g., Savings Account">
+                </div>
+                <div class="form-group">
+                    <label>Initial Balance</label>
+                    <input type="number" id="accBalance" required step="0.01" placeholder="0.00">
+                </div>
+                <button type="submit" class="btn btn-primary">Add Account</button>
+            </form>
+        </div>
+
+        <div class="dashboard-grid">
+            <div id="accountsList"></div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - FinTrack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="settings">
+    <nav class="sidebar">
+        <div class="brand">FinTrack<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="transactions.html">Transactions</a></li>
+            <li><a href="goals.html">Goals</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="accounts.html">Accounts</a></li>
+            <li><a href="notifications.html">Notifications</a></li>
+            <li><a href="settings.html" class="active">Settings</a></li>
+        </ul>
+        <button id="logoutBtn" class="btn btn-danger btn-block">Logout</button>
+    </nav>
+    <main class="main-content">
+        <header>
+            <div>
+                <h1>Settings</h1>
+                <p>Manage your account preferences</p>
+            </div>
+        </header>
+        <div class="card form-card">
+            <h3>Profile</h3>
+            <form id="profileForm">
+                <div class="form-group">
+                    <label>Update Name</label>
+                    <input type="text" id="updateName" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Save Profile</button>
+            </form>
+        </div>
+        <div class="card mt-20">
+            <h3>Preferences</h3>
+            <div class="setting-item">
+                <span>Dark Mode</span>
+                <label class="switch">
+                    <input type="checkbox" id="darkModeToggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+        <div class="card mt-20 border-danger">
+            <h3 class="text-danger">Danger Zone</h3>
+            <p>Resetting data will permanently delete all transactions, goals, accounts, and budgets.</p>
+            <button id="resetDataBtn" class="btn btn-danger">Reset All Data</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

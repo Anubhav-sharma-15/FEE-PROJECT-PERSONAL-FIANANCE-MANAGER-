@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - FinTrack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="dashboard">
+    <nav class="sidebar">
+        <div class="brand">FinTrack<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="dashboard.html" class="active">Dashboard</a></li>
+            <li><a href="transactions.html">Transactions</a></li>
+            <li><a href="goals.html">Goals</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="accounts.html">Accounts</a></li>
+            <li><a href="notifications.html">Notifications <span id="nav-badge" class="badge hidden"></span></a></li>
+            <li><a href="settings.html">Settings</a></li>
+        </ul>
+        <button id="logoutBtn" class="btn btn-danger btn-block">Logout</button>
+    </nav>
+    <main class="main-content">
+        <header>
+            <h1 id="greeting">Dashboard</h1>
+        </header>
+        <div class="summary-cards">
+            <div class="card bg-primary text-white">
+                <h3>Total Balance</h3>
+                <h2 id="dashBalance">₹0.00</h2>
+            </div>
+            <div class="card bg-success text-white">
+                <h3>Total Income</h3>
+                <h2 id="dashIncome">₹0.00</h2>
+            </div>
+            <div class="card bg-danger text-white">
+                <h3>Total Expenses</h3>
+                <h2 id="dashExpense">₹0.00</h2>
+            </div>
+        </div>
+        <div class="dashboard-grid">
+            <div class="card">
+                <h3>Recent Transactions</h3>
+                <ul id="recentTransactions" class="item-list"></ul>
+            </div>
+            <div class="card">
+                <h3>Quick Insights</h3>
+                <div id="quickInsights"></div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

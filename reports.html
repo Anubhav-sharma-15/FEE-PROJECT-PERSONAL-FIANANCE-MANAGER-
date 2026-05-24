@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports - FinTrack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="reports">
+    <nav class="sidebar">
+        <div class="brand">FinTrack<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="transactions.html">Transactions</a></li>
+            <li><a href="goals.html">Goals</a></li>
+            <li><a href="budget.html">Budget</a></li>
+            <li><a href="reports.html" class="active">Reports</a></li>
+            <li><a href="accounts.html">Accounts</a></li>
+            <li><a href="notifications.html">Notifications</a></li>
+            <li><a href="settings.html">Settings</a></li>
+        </ul>
+        <button id="logoutBtn" class="btn btn-danger btn-block">Logout</button>
+    </nav>
+    <main class="main-content">
+        <header><h1>Financial Reports</h1></header>
+        <div class="card">
+            <h3>Income vs Expense</h3>
+            <div class="chart-container" id="overviewChart"></div>
+        </div>
+        <div class="card mt-20">
+            <h3>Expenses by Category</h3>
+            <div class="chart-container" id="categoryChart"></div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
